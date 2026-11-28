@@ -2214,13 +2214,13 @@ We've used Morton Parasols before and want to use them again, or an equivalent c
 
 - **2× side-pole (cantilever) parasols** — clear underneath (like the Morton Malaga we've had for years), **marine / corrosion-grade** for the exposed seafront:
   - **Dining: 3 × 3m** (square)
-  - **Sofa: ~4m of cover** — the available shape depends on the brand: **Malaga → 4 × 4m square**; **Bambrella → 3 × 4m rectangle** (the Bambrella Hurricane's largest *square* is only 3.4m, so it can't do 4×4 — its sofa option is the rectangle). Both cover the ~4 × 3m sofa footprint. *(For the Bambrella rectangle, confirm the long side reaches **away** from the post; and ask if a 4×4 square is possible as a special.)*
+  - **Sofa: 3 × 3m** (square) *(revised 28 Nov 2026 — the sofa area is now 3 × 3m, so both parasols are the same size; supersedes the earlier 4 × 4 / 3 × 4 options)*
 - **Frame:** marine-grade aluminium with **stainless fittings** (salt-air corrosion is the real enemy here, more than the wind rating)
 - **Fabric:** solution-dyed acrylic (Recasens / Sunbrella or equivalent), Brighton coastal exposure
-- **Model — being finalised; the sofa shape maps to the brand** (Malaga is square-only; Bambrella's max square is 3.4m):
-  - **Morton Malaga** → **3×3 + 4×4 square** pair. Proven, cleaner reviews; **marine version available** + **stainless fittings throughout** as standard; gas-spring "easy-up"; 100mm aluminium mast; **heating + LED available** (incl. battery-LED); from **~£2,900**.
-  - **Bambrella Hurricane Side Wind** → **3×3 square + 3×4 rectangle**. Marine-grade aluminium + stainless; 360° rotation + 45° tilt; integral heaters/LED (mast-internal wiring); **~£1.5–3.1k each**. *(Buy the aluminium Hurricane, not bamboo; confirm the rectangle's orientation.)*
-  - *Wind rating is moot (we furl on a weighted base), so the call is **marine build + track record + price + square-vs-rectangle shape** — and the two are close.* **Getting quotes for both (7 June).**
+- **Model — being finalised** (both brands make a 3 × 3m square):
+  - **Morton Malaga** → **2 × 3×3 square**. Proven, cleaner reviews; **marine version available** + **stainless fittings throughout** as standard; gas-spring "easy-up"; 100mm aluminium mast; **heating + LED available**. *List (Nov 2026): 3×3 ~£1,791 ex VAT + base (full pedestal £660 / deck plate £398 / in-ground anchor £445) + cover £119; LED £481, heater £235. Morton does not make a 4 × 4 square.*
+  - **Bambrella Hurricane Side Wind** → **2 × 3×3 square**. Marine-grade aluminium + stainless; 360° rotation + 45° tilt; integral heaters/LED (mast-internal wiring). *Recasens fabric (5-yr fabric warranty; frame 5-yr): ~£1,943 ex VAT direct, ~£1,968 inc VAT at Shade Specialists; base frame ~£285 inc + granite weights extra.* *(Buy the aluminium Hurricane, not bamboo.)*
+  - *Wind rating is moot (we furl on a weighted base), so the call is **marine build + track record + price** — and the two are close.*
 
 **Heating / lighting & side panels (both):** both offer integrated **infra-red heating + LED lighting** (Bambrella's is clearly integral — mast-internal wiring, LED in the frame extrusion; Morton's exact fitment to confirm, with a battery-LED fallback). **Neither cantilever offers full side panels** — both do **valances** (short fabric drops for low sun) only. Actual side/wind screening would come from **separate screens** (Morton "terrace screens") or our planters/glass windbreak — not the parasol.
 
@@ -2441,7 +2441,7 @@ Roof waterproofing / insulation / deck and the scaffold (**separate roof contrac
 
 Confirm BC guarding now the hot-tub glass guards the east/north sides directly (old M5/M6 planters removed).
 
-**6. Parasols (Part P)** — 2× **cantilever side-pole**, marine-grade: dining **3×3**, sofa **4×4 or 3×4** (per chosen brand). **Bases recessed into / below the tiling** (set into the pedestal void on the ~300mm raised FA2 tiling, bearing on the Protectoboard via a load-spreading plate, mast collared flush — **no roof penetration**); fallback = surface-weighted base over a pedestal load-spread or ballasted within a planter; **furl in strong wind**. **PC sum** until the model is chosen.
+**6. Parasols (Part P)** — 2× **cantilever side-pole**, marine-grade: dining **3×3**, sofa **3×3**. **Bases recessed into / below the tiling** (set into the pedestal void on the ~300mm raised FA2 tiling, bearing on the Protectoboard via a load-spreading plate, mast collared flush — **no roof penetration**); fallback = surface-weighted base over a pedestal load-spread or ballasted within a planter; **furl in strong wind**. **PC sum** until the model is chosen.
 
 **7. Study door / window (Part Q)** — **lower the sill 170mm** flush with the internal floor; new door/window unit; **watertight level-threshold** detail (e.g. threshold drainage channel). **Fenestration change → LBC.**
 
