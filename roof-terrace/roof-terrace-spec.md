@@ -2404,6 +2404,8 @@ Roof waterproofing / insulation / deck and the scaffold (**separate roof contrac
 
 # Specification of Works — Phase 2 (needs planning / LBC)
 
+> **Superseded (1 Dec 2026):** the full Phase 2 Specification of Works is now in **[phase2-specification-of-works.md](phase2-specification-of-works.md)**, in Ronan's Phase 1 format. Where the outline below differs, that document wins.
+
 > **Purpose.** The consent-dependent works, for **Seaview as main contractor**, building on the Phase-1 provisions. **Subject to planning permission / Listed Building Consent** — built after the scaffold is down, so **all Phase-2 materials and the hot tub come up together in a single builder-orchestrated crane lift once consent is through** (see [Programme & Phasing](#programme--phasing--two-phase-delivery)). Same basis as Phase 1 (builder supplies & installs; PC sums where a product isn't finalised; dimensions approximate — verify with Ronan).
 
 ## Work sections
