@@ -2119,7 +2119,7 @@ Grouped on the terrace wall beside the wet room door, IP55+ weatherproof:
 
 > **🗓 Phase 2** (needs planning/LBC). It arrives **by crane in Phase 2** — in the **single post-consent crane lift** that also brings up the Phase-2 building materials, glass and parasols (see [Programme & Phasing](#programme--phasing--two-phase-delivery)). The **tub's footprint is tiled in Phase 1 on a denser pedestal grid** and the tub is craned onto the tiles in Phase 2 *(2 Dec 2026)*. *Phase-1 provisions to build in now:* the dedicated radial first-fix, the drain roof penetration and the denser pedestal grid.
 
-> **✅ Decision (Dec 2026): Hot Spring Jetsetter LX** (Highlife collection), UK 16 A build, from Happy Hot Tubs (Worthing). Ice Grey shell, Charcoal cabinet; new or a lightly used 2024 model (the tub itself is unchanged between model years).
+> **✅ Decision (Dec 2026): Hot Spring Jetsetter LX** (Highlife collection), UK 16 A build, from Happy Hot Tubs (Worthing). Ice Grey shell, Charcoal cabinet; a lightly used 2024 model with a 3-year manufacturer-backed warranty, agreed Dec 2026 (the tub is unchanged between model years).
 >
 > - **Size and weight:** 213 × 173 × 84 cm; 950 L; 235 kg dry; ≈1,185 kg shell + water (Hot Spring's 1,425 kg includes 3 adults); ≈322 kg/m².
 > - **Build:** polymer frame and base pan (no timber); multi-layer foam insulation; Wavemaster 9000 2.5 HP jet pump plus SilentFlo 5000 quiet circulation pump; 195 ft² filtration; **FreshWater salt water care** (client's choice).
@@ -2127,7 +2127,9 @@ Grouped on the terrace wall beside the wet room door, IP55+ weatherproof:
 > - **Position:** north-west corner of the main terrace (GA 100 Rev C), long side east–west, beside M7. The sauna's north wall to the parapet inner face is ≈2.96 m (scaled).
 > - **Base:** **on the tiles** (FA3 tile top ≈120 mm above the Protectoboard) over a **denser pedestal grid** (mid-edge + centre supports, heads locked, one acoustic pad per pedestal, set dead level), with the supplier's thin insulated jigsaw mat on top. Drains freely through the open joints; pedestals take out the roof fall. Tub supplier to confirm this meets Hot Spring's installation and warranty requirement.
 > - **Glass:** hot-tub runs set to **installed tub rim + 1,100 mm** (Part L).
-> - **Power:** dedicated radial sized for the 16 A build (keeping the planned 32A first-fix gives headroom).
+> - **Power:** 1.5 kW heater. It runs on 13 A, but the heater only runs at the same time as the jet pump on a **20 A supply** (dealer advice), so wire a **dedicated 20 A+ radial** (the planned 32A first-fix covers it).
+> - **Cover and lifter:** this tub has a custom cover that folds off the **short side**. Leave **≥600 mm clear at the east (short) end** for the lifter. That suits the layout: north is the parapet glass and the south side is the walkway in front of the sauna doors.
+> - **Water:** FreshWater salt system. It needs **softened fill water**, and Brighton's supply is hard, so fill through a portable softener.
 > - **Delivery:** in the Phase-2 crane lift, or a separate lift if the builder prefers; Happy to position and install on the roof.
 >
 > *The shortlist below is kept for the record.*
