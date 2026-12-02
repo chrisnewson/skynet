@@ -15,7 +15,7 @@ First client draft of the Phase 2 Specification of Works, for Ronan (Bond McCart
 |  |  |
 |---|---|
 | Project address | Roof Terrace, Flat 6, 22 Sussex Square, Brighton BN2 5AA |
-| Scope of works | Phase 2 of the Roof Terrace Works: new timber-framed sauna and wet-room building clad in anthracite standing seam; hot tub on a load-spreading base; frameless low-iron glass guarding; two cantilever parasols on recessed bases; planter lighting and terrace sockets; final service connections to the Phase 1 provisions; tiling completion |
+| Scope of works | Phase 2 of the Roof Terrace Works: new timber-framed sauna and wet-room building clad in anthracite standing seam; hot tub on the Phase 1 tiling; frameless low-iron glass guarding; two cantilever parasols on recessed bases; planter lighting and terrace sockets; final service connections to the Phase 1 provisions; tiling completion |
 | Employer (Client) | Chris Newson |
 | Contract Administrator | Bond McCart (Ronan Bond) **[CONFIRM]** |
 | Principal Designer / CDM | To be appointed under the Construction (Design and Management) Regulations 2015. On a domestic project, if none is appointed the duty falls to the lead designer (Bond McCart) and the principal contractor **[CONFIRM]** |
@@ -30,7 +30,7 @@ First client draft of the Phase 2 Specification of Works, for Ronan (Bond McCart
 
 | Ref | Description | Cost |
 |---|---|---|
-| 2.00.01 | Phase 2 comprises the consent-dependent works listed under Scope of works, connecting to the services, penetrations, pedestal provisions and un-tiled footprints left by Phase 1. |  |
+| 2.00.01 | Phase 2 comprises the consent-dependent works listed under Scope of works, connecting to the services, penetrations, pedestal provisions and the un-tiled building footprint left by Phase 1. |  |
 | 2.00.02 | 22 Sussex Square is Grade I listed. Phase 2 requires Listed Building Consent and planning permission (ref **[TBC]**). No work starts until consent is granted, pre-commencement conditions are discharged and the freeholder's licence for alterations is completed. Any condition requiring materials samples or details is to be satisfied before ordering. |  |
 | 2.00.03 | All provisional sums, provisional quantities and PC sums are only to be expended under the direction of the Contract Administrator. |  |
 | 2.00.04 | No claim shall be considered which results from lack of knowledge and discrepancy from information reasonably obtained from on-site investigations. |  |
@@ -49,7 +49,7 @@ First client draft of the Phase 2 Specification of Works, for Ronan (Bond McCart
 |---|---|---|
 | 2.01.01 | The Phase 1 scaffold is to be reduced to a scaffold tower for the Phase 2 works. **All access for operatives and materials is via the scaffold tower.** The tower is erected under the main building contract and paid for directly by the Client: the Contractor is not to price for scaffold, but is to coordinate with the scaffolders and use it safely. |  |
 | 2.01.02 | Heavy items: the Contractor is to state how the hot tub (empty) and other heavy items will be lifted (hoist on the tower or a separate lift), and price that separately with any permits needed **[CONFIRM]**. |  |
-| 2.01.03 | Protect the existing tiling, planters, kitchen and planting with boarding, and the exposed Protectoboard in the un-tiled footprints, for the duration. Make good any damage. |  |
+| 2.01.03 | Protect the existing tiling, planters, kitchen and planting with boarding, and the exposed Protectoboard in the un-tiled building footprint, for the duration. Make good any damage. |  |
 
 ### 2.02.00 Sauna and wet-room building – shell. Floor area 3. See GA 100 C and GA 350
 
@@ -102,12 +102,12 @@ Room 2,150mm (N–S) × 940mm, narrowing to 720mm where it dog-legs round the ex
 
 | Ref | Description | Cost |
 |---|---|---|
-| 2.05.01 | Hot tub bought by the Client and free-issued to the Contractor to receive, install and connect: **Hot Spring Highlife Jetsetter LX** (UK 16A model, ex-display), subject to the structural engineer's confirmation **[Allan Wiseman, pending]**. 213 × 173 × 84cm high; 950 litres; 235kg dry; about 1,185kg shell plus water (1,425kg quoted with 3 adults). Polymer frame with full base pan, no timber. |  |
-| 2.05.02 | Position per GA 100 C: north-west corner of FA3, long side east–west (along the joists), starting 0.4–0.67m from the west parapet beside planter M7. Comply with any conditions in the engineer's confirmation (for example occupants, or reducing M7 to 350mm deep). |  |
-| 2.05.03 | Clear the footprint of any interim ballast or protection left from Phase 1. Lay the thin insulated interlocking base mat, supplied by the hot tub supplier, directly on the Protectoboard, with no paving under the tub. Levelling approach **[to be confirmed]**: the roof falls mean the tub must be brought level to the manufacturer's tolerance without point-loading the Protectoboard. Contractor to propose a method for approval by Hot Spring and the engineer. |  |
-| 2.05.04 | Delivery **[to be confirmed]**: either arranged by the Client directly with the supplier, or delivered to the Contractor's yard for the Contractor to bring to site. Price both options separately. Lift the empty tub (235kg) onto the terrace per 2.01.02, using the supplier's lifting guidance; position, level and commission with the supplier. |  |
-| 2.05.05 | Electrical: connect the 230V 16A UK model to the Phase 1 dedicated radial via an outdoor RCD-protected rotary isolator beside the tub, to the manufacturer's requirements. Drain to the Phase 1 capped penetration. First fill, salt system set-up and handover with the supplier. |  |
-| 2.05.06 | Tile up to the tub edge to match, with a neat removable edge trim. The 84cm tub height sits within the 2,000mm-above-base glass on GA 350 Rev A. |  |
+| 2.05.01 | Hot tub bought by the Client and free-issued to the Contractor to receive, install and connect: **Hot Spring Highlife Jetsetter LX** (pre-owned 2024, Ice Grey shell / Charcoal cabinet, from Happy Hot Tubs, Worthing), **confirmed by the structural engineer** (Allan Wiseman, 1 Dec 2026: no more onerous than the Marquis Spirit checked in SET 1; Building Control to confirm the calculations are sufficient). 213 × 173 × 84cm high; 950 litres; 235kg dry; about 1,185kg shell plus water (1,425kg quoted with 3 adults). Polymer frame with full base pan, no timber. |  |
+| 2.05.02 | Position per GA 100 C: north-west corner of FA3, long side east–west (along the joists), starting 0.4–0.67m from the west parapet beside planter M7. Engineer's conditions: keep the waterproofing robustly protected; planters must drain freely (raised on spacers, bearers sympathetically supported). |  |
+| 2.05.03 | Base: the tub sits **on the Phase 1 tiling**. The tub footprint was tiled in Phase 1 on a **denser pedestal grid** (supports at slab corners, long-edge mid-points and centre; heads locked; one acoustic pad per pedestal; set dead level), so drainage runs freely under the tub and no further levelling is needed. Check level before placing. The supplier lays its insulated jigsaw mat on the tiles and cuts it to size once the tub is down. |  |
+| 2.05.04 | Delivery and lift: the supplier (Happy Hot Tubs) positions, installs and commissions the tub on the roof. The empty tub (235kg) goes up either in a crane lift sourced by the supplier (invoiced direct to the Client) or with the Contractor's lift of other Phase 2 materials (2.01.02). **Contractor to price the coordinated option and state a preference.** Delivery by arrangement in 2027. |  |
+| 2.05.05 | Electrical: 1.5 kW heater. Supply a **dedicated 20A radial** (from the Phase 1 provision) so the heater can run with the jet pump, via an outdoor RCD-protected rotary isolator beside the tub, to the manufacturer's requirements. Drain to the Phase 1 capped penetration. First fill with **softened water** (portable softener) for the FreshWater salt system; set-up and handover with the supplier. |  |
+| 2.05.06 | The tub's custom cover folds off the **short (east) end**: keep at least 600mm clear there for the lifter. Hot-tub glass is set from the installed rim (2.06.05–06). |  |
 
 ### 2.06.00 Glass fall protection. Floor areas 2 and 3
 
@@ -117,8 +117,8 @@ Room 2,150mm (N–S) × 940mm, narrowing to 720mm where it dog-legs round the ex
 | 2.06.02 | Heights and lengths per GA 350 Rev A (Nov 2026, glass reduced in height at heritage request). Figures below are scaled from that drawing (±25mm) **[Ronan to dimension]**. The parapet coping is the reference. |  |
 | 2.06.03 | Run 1 – west parapet, dining (FA2): top about 180mm above the coping, about 1,100mm above the FA2 tile level. About 5.1m long. |  |
 | 2.06.04 | Run 2 – west parapet, between the building and the hot tub (FA3): same top line as Run 1, about 180mm above the coping. About 0.8m long. |  |
-| 2.06.05 | Run 3 – west parapet, at the hot tub: top about 740mm above the coping, 2,000mm above the tub base. About 2.15m long, to the north parapet. |  |
-| 2.06.06 | Run 4 – north parapet, at the hot tub: top about 740mm above the coping, matching Run 3. About 3.0m long. |  |
+| 2.06.05 | Run 3 – west parapet, at the hot tub: top at the **installed tub rim + 1,100mm** (about 1,950–1,960mm above the tile, about 800–810mm above the coping; the tile is about 1,150mm below the coping). Measure and set on site once the tub is installed. About 2.15m long, to the north parapet. |  |
+| 2.06.06 | Run 4 – north parapet, at the hot tub: top matching Run 3 (installed tub rim + 1,100mm). About 3.0m long. |  |
 | 2.06.07 | Glass designed to BS 6180 / Approved Document K for the guarding loads. Contractor to provide design calculations for Building Control. |  |
 
 ### 2.07.00 Parasols. Floor area 2
@@ -145,7 +145,7 @@ Room 2,150mm (N–S) × 940mm, narrowing to 720mm where it dog-legs round the ex
 
 | Ref | Description | Cost |
 |---|---|---|
-| 2.09.01 | Confirm the consumer unit can take the new circuits (sauna 40A, shower 45A, hot tub 16A, sockets 20A); allow to upgrade if not **[provisional sum]**. All circuits RCD/RCBO protected. Note: sauna (40A), shower (45A) and hot tub (16A) running together exceed a typical domestic main fuse. Check the incoming supply early and allow for simple load management (for example, the shower or tub heater locked out while the sauna heats) rather than a supply upgrade. |  |
+| 2.09.01 | Confirm the consumer unit can take the new circuits (sauna 40A, shower 45A, hot tub 20A, sockets 20A); allow to upgrade if not **[provisional sum]**. All circuits RCD/RCBO protected. Note: sauna (40A), shower (45A) and hot tub (20A) running together exceed a typical domestic main fuse. Check the incoming supply early and allow for simple load management (for example, the shower or tub heater locked out while the sauna heats) rather than a supply upgrade. |  |
 | 2.09.02 | Sauna heater: Shelly Plus 1PM driving a 40A contactor, acting only as a local power cut-off (heater control is by the Fenix panel, 2.03.05), plus a 40A DP rotary isolator outdoors beside the sauna door. |  |
 | 2.09.03 | Outdoor control points, IP55+, beside each door: sauna light switch; wet-room light switch; extractor fan 3-pole isolator; 45A DP shower isolator. Shelly relays behind the light switches. |  |
 | 2.09.04 | 2 no. eave-soffit LED downlights over the sauna and wet-room doors, warm white, dimmable, joining the Phase 1 lighting zones and the master override push-button beside the sauna door. |  |
@@ -157,7 +157,7 @@ Room 2,150mm (N–S) × 940mm, narrowing to 720mm where it dog-legs round the ex
 
 | Ref | Description | Cost |
 |---|---|---|
-| 2.10.01 | Tile up to the building and around the hot-tub base to match the Phase 1 granite paving and pedestals, using the spare slabs held in the Client's garage. Pedestal heights to suit the thresholds. |  |
+| 2.10.01 | Tile up to the building to match the Phase 1 granite paving and pedestals, using the spare slabs held in the Client's garage. Pedestal heights to suit the thresholds. |  |
 | 2.10.02 | Make good any Phase 1 tiling, planters or kitchen disturbed by the works. |  |
 
 ### 2.11.00 Building Control and handover
@@ -201,11 +201,11 @@ Room 2,150mm (N–S) × 940mm, narrowing to 720mm where it dog-legs round the ex
 
 **For Chris**
 
-- [ ] Allan's confirmation of the Jetsetter LX, and any conditions to write in. Also ask him to check the joists under the sauna and the east dining bay for Phase 2.
-- [ ] Hot tub levelling approach on the mat over the roof falls (supplier, engineer, Contractor).
-- [ ] Hot tub delivery: direct from the supplier, or via the builder's yard.
+- [x] Allan's confirmation of the Jetsetter LX (1 Dec 2026; conditions written into 2.05.02). Still to do: Building Control to accept SET 1 Rev C; ask Allan to check the joists under the sauna and the east dining bay.
+- [x] Hot tub levelling: tub on the tiles over a denser pedestal grid (2.05.03).
+- [ ] Hot tub lift: supplier-sourced crane, or coordinated with the Contractor's Phase 2 lift (2.05.04).
 - [ ] Parasol make: Morton Malaga or Bambrella Hurricane.
-- [ ] Phase 1 tub footprint not yet done: decide un-tiled vs loose-slab interim ballast before Phase 1 finishes.
+- [x] Phase 1 tub footprint: tiled on a denser pedestal grid (asked of Matt 2 Dec 2026; confirm done).
 - [ ] Can the hot tub come up via the scaffold tower (hoist), or is a crane still needed?
 
 **For Ronan**
