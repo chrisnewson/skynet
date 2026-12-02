@@ -140,7 +140,7 @@ The **flat-roof replacement is going ahead as a separate job**. **Scaffolding go
 | Part | Phase | Phasing note |
 |---|---|---|
 | **A — Roof Build-up & Structure** | **1** | The roof job itself + the tiling substrate. Carries the critical penetration and levels provisions. |
-| **B — Tiling** | **1** | Tile the terrace in Phase 1, **leaving the sauna/wet-room building footprint AND the hot-tub footprint un-tiled** (both bear on the roof build-up — the hot tub is built straight off the Protectoboard in Phase 2). **Set out the parasol-base recesses + building/hot-tub load-spread positions now.** |
+| **B — Tiling** | **1** | Tile the terrace in Phase 1, **leaving only the sauna/wet-room building footprint un-tiled** (it bears on the roof build-up). the **hot-tub footprint is now tiled in Phase 1** with a **denser pedestal grid** (mid-edge + centre supports, heads locked, one acoustic pad per pedestal, set level) and the tub sits **on the tiles** on the supplier's thin insulated mat *(decided 2 Dec 2026)*. **Set out the parasol-base recesses + building load-spread positions now.** |
 | **C — Planters** | **1** | **All planters in Phase 1** *(16 June)*, built from salvaged deck boards. M7 (beside the hot-tub footprint) built ahead of the Phase-2 crane lift — accepted small risk; coordinate the crane path. |
 | **D — Planting** | **1** | Follows the planters; **final planting plan still to be agreed**. |
 | **E — Outdoor Tap** | **1** | — |
@@ -150,10 +150,10 @@ The **flat-roof replacement is going ahead as a separate job**. **Scaffolding go
 | **I — Parapet Bird Deterrent** | **1** | Post-and-wire on the precast concrete coping; chimney cowl swapped. |
 | **J — Smart Control** | **Split** | Terrace/lighting Shellys with Phase 1; the sauna-heater contactor with Phase 2. |
 | **K — Electrical / Lighting** | **Split** | First-fix cabling, terrace lighting and terrace sockets in Phase 1; the building door downlights and the sauna/wet-room/hot-tub final connections in Phase 2. |
-| **L — Fall Protection (Glass)** | **2** | **All glass is Phase 2** *(updated 16 June)*: a **west dining screen** (top 1400mm above FFL) plus **two hot-tub runs** (2000mm above FFL; north-wall run 2800mm long). The south/east dining glass stays deleted (M2 planters guard there). All fixes into parapet masonry — **no roof lock-in** — so it waits with the tub. Run in sections to save cost; SE sets the bottom height per run. |
+| **L — Fall Protection (Glass)** | **2** | **All glass is Phase 2** *(updated 16 June)*: a **west dining screen** (top 1400mm above FFL) plus **two hot-tub runs** (top = **installed tub rim + 1,100mm**, ≈1,950–1,960mm above the tile; north-wall run 2800mm long). The south/east dining glass stays deleted (M2 planters guard there). All fixes into parapet masonry — **no roof lock-in** — so it waits with the tub. Run in sections to save cost; SE sets the bottom height per run. |
 | **M — Sauna** | **2** | Building — needs consent. *Phase-1 provision:* floor-drain penetration through the roof + heater/light/socket cabling first-fix. |
 | **N — Wet Room** | **2** | Building — needs consent. *Phase-1 provision:* WC soil + linear-drain + basin + electric-shower + external-shower penetrations, and electrical first-fix. |
-| **O — Hot Tub** | **2** | Arrives by **crane** in Phase 2 — in the **single post-consent lift** with the Phase-2 materials (see below). The tub's footprint is **left un-tiled** in Phase 1; the **dense pedestal cluster / continuous load-spreading base is built straight off the Protectoboard in Phase 2**, the tub placed on top. *Phase-1 provision:* 32A radial first-fix + drain penetration only. |
+| **O — Hot Tub** | **2** | Arrives by **crane** in Phase 2 — in the **single post-consent lift** with the Phase-2 materials (see below). **Jetsetter LX chosen** (Part O). Its footprint is **tiled in Phase 1 on a denser pedestal grid**; the tub sits on the tiles on the supplier's insulated mat *(2 Dec 2026)*. *Phase-1 provision:* dedicated radial first-fix + drain penetration + the denser pedestal grid. |
 | **P — Parasols** | **2** | "Umbrellas" — with the building. *Phase-1 provision:* the **recessed base pockets + load-spread** for the two bases (set into / below the tiling on the raised FA2 section, bearing on the Protectoboard) set out **before** the pedestal grid is fixed. |
 | **Q — Study Door / Window** | **2** | Fenestration change → LBC. *Phase-1 provision:* set the narrow-section tile FFL so the future lowered, level threshold will work. |
 
@@ -164,7 +164,7 @@ These are Phase-2 items, but they **must be physically built / set out during Ph
 1. **All roof penetrations — including the Phase-2 ones — set out and capped before the roofer closes up.** The sauna floor drain, the wet-room linear drain + basin + electric-shower + external-shower, the **WC 110mm soil**, and the **hot-tub drain** all pierce the roof. The roofing contractor can insert and cap them for us to connect later — *but only if they have the exact positions in advance* (Part A). **This is the single highest-risk item: a missed penetration can't be added without opening the new roof.**
 2. **Service first-fix under the tiles — capped and labelled.** Hot-tub **32A radial** (Part O), sauna **40A heater feed** (Part M), wet-room **electric-shower 45A + light + fan** (Part N), terrace sockets (Part K), and the **cold-water tees** for the tap, kitchen, external shower and wet room (Parts E, F, N). Routed in the pedestal void before the tile finish goes down.
 3. **Parasol-base recesses formed before the tile field is laid.** The **two parasol bases are recessed into / below the tiling** (into the pedestal void on the raised FA2 tiling, bearing on the Protectoboard — Part P), so their **recess pockets + load-spreading plates must be formed before the tile field is laid** — these are the only heavy-load provisions that lock in *under* the tiles. *(The hot-tub and building load-spread bases are built later, on the exposed Protectoboard of their un-tiled footprints — see #4 — so they are not a Phase-1 under-tile lock-in.)*
-4. **Leave the sauna/wet-room building footprint AND the hot-tub footprint un-tiled** — both are built on the roof build-up in Phase 2 (the building bears on it; the **hot tub's dense pedestal cluster / continuous load-spreading base is built straight off the Protectoboard**), so you tile up to them then. Protect the exposed insulation in **both** un-tiled footprints with **ballast / weather protection through the consent wait** (Part A).
+4. **Leave the sauna/wet-room building footprint un-tiled** — it is built on the roof build-up in Phase 2, so you tile up to it then. Protect its exposed insulation with **ballast / weather protection through the consent wait** (Part A). **The hot-tub footprint is now tiled in Phase 1** on a **denser pedestal grid** (mid-edge + centre supports, heads locked, one acoustic pad per pedestal, set dead level); the tub sits on the tiles *(2 Dec 2026 — reverses the 30 Jun 'un-tiled' decision)*.
 5. **Set the narrow-section tile FFL to suit the Phase-2 lowered study threshold** (Part Q), so the level access works once the new door/window goes in.
 
 > **⚠ Phase-1 site logistics — keep water on the roof for the whole build.** All planting goes in during Phase 1 (Part D) and must be **watered right through the ~12-week summer build to handover**, so **a working tap (the existing one, or a temporary standpipe teed off the building cold supply) must remain available on the roof at all times during Phase 1**. The tap is being relocated (Part E) — **sequence the changeover so the supply is never capped off with plants in the ground**, and agree who is responsible for watering during the build.
@@ -175,7 +175,7 @@ These are Phase-2 items, but they **must be physically built / set out during Ph
 
 **Why this way:** the consent-dependent items are the expensive, design-specific ones — the **sauna kit, cladding, the glass (cut to the final layout), the hot tub, parasols, and the door/window**. Buying and lifting them only **after** consent removes the risk of paying for things planning might still change on a Grade I listed scheme. A crane is needed for the hot tub anyway, so adding the materials to that one mobilisation is largely marginal — one survey, one set of permits, one oversail consent. The terrace is **fully usable after Phase 1 regardless** (tiled, planted, kitchen, tap, lighting); only the sauna / tub / glass are pending.
 
-**Two footprints are left un-tiled in Phase 1 — the sauna/wet-room building and the hot tub.** Both bear on the roof build-up: the building is built on it in Phase 2, and the **hot tub's dense pedestal cluster / continuous load-spreading base is built straight off the exposed Protectoboard** then, with the tub craned on top. You tile up to both footprints. **Spare tiles are held in the client's garage** to make good if anything has to be lifted and relaid after a planning-driven change.
+**One footprint is left un-tiled in Phase 1 — the sauna/wet-room building**, which is built on the roof build-up in Phase 2; you tile up to it. **The hot-tub footprint is tiled now** on a **denser pedestal grid** and the tub is craned onto the tiles in Phase 2 *(2 Dec 2026)*: open joints keep drainage free under the tub and the pedestals take out the roof fall so the tub sits level. **Spare tiles are held in the client's garage** to make good if anything has to be lifted and relaid after a planning-driven change.
 
 **The lift (see Part O):** a **mobile-crane contract lift** — *not* a lorry-loader (the terrace is ~3 storeys up and ~10–15 m in from the rear street, past a lorry-loader's envelope). The crane lifts the tub **empty** (dry weight a few hundred kg), so **reach and access — not weight — are the constraint.** The **builder coordinates** it: crane survey, the Brighton & Hove **road-closure / parking-suspension permit**, **oversail consent** from affected neighbours (the jib swings over adjoining property), and **ground-bearing checks** (Regency pavements often have vaults beneath). The hot-tub dealer supplies the tub kerbside with its designated lifting points; a specialist crane firm executes the lift.
 
@@ -208,7 +208,7 @@ These are Phase-2 items, but they **must be physically built / set out during Ph
 
 # PART A — ROOF BUILD-UP & STRUCTURE (ASPHALT, INSULATION, JOISTS)
 
-> **🗓 Phase 1** — the roof job itself + the tiling substrate. This Part carries the **critical Phase-1 provisions** (roof penetrations, levels, ballast of the un-tiled building **and hot-tub** footprints). See [Programme & Phasing](#programme--phasing--two-phase-delivery), and the "Programme / phasing" subsection below.
+> **🗓 Phase 1** — the roof job itself + the tiling substrate. This Part carries the **critical Phase-1 provisions** (roof penetrations, levels, ballast of the un-tiled building footprint). See [Programme & Phasing](#programme--phasing--two-phase-delivery), and the "Programme / phasing" subsection below.
 
 This section is foundational to most others — please read alongside PART O (hot tub), PART B (tiling), and PART C (planters), since loads from those land here.
 
@@ -413,7 +413,7 @@ The engineer notes the ~50% remaining joist capacity is **a comfortable margin t
 
 # PART B — TERRACE TILING SYSTEM
 
-> **🗓 Phase 1** — with two Phase-2 carve-outs. **Tile the terrace in Phase 1, leaving the sauna/wet-room building footprint AND the hot-tub footprint un-tiled** — both bear on the roof build-up (the building is built on it; the **hot tub is built straight off the Protectoboard** in Phase 2). Tile up to both once built. **Set out the two parasol-base recesses now** (the only heavy-load provision under the tile field), before the pedestal grid is fixed. See [Programme & Phasing](#programme--phasing--two-phase-delivery).
+> **🗓 Phase 1** — with two Phase-2 carve-outs. **Tile the terrace in Phase 1, leaving only the sauna/wet-room building footprint un-tiled** (it is built on the roof build-up); tile up to it once built. **The hot-tub footprint is tiled now on a denser pedestal grid** and the tub sits on the tiles *(2 Dec 2026)*. **Set out the two parasol-base recesses now** (the only heavy-load provision under the tile field), before the pedestal grid is fixed. See [Programme & Phasing](#programme--phasing--two-phase-delivery).
 
 **Estimated tiled area: ~104m²** (of the ~120m² gross terrace footprint, once the building, hot tub, kitchen and storage footprints are subtracted).
 
@@ -422,13 +422,12 @@ The engineer notes the ~50% remaining joist capacity is **a comfortable margin t
 | Subtraction | Approx m² |
 |---|---|
 | Sauna/wet room building external footprint (~2.90 × 2.49m) | ~7.2 |
-| Hot-tub footprint (~1.7 × 2.1m) — **un-tiled; tub built off the Protectoboard in Phase 2** | ~3.2 |
 | Outdoor kitchen run incl. the Litter Robot store (~4.2m run, 0.7m deep / 1.0m at the litter end) | ~3.3 |
 | Storage units — Store 1 (~0.8) + Store 4 (~1.9) *(Store 2 counted in the kitchen run; Store 3 removed)* | ~2.7 |
-| **Total subtracted** | **~16.4** |
-| **Net tiled area (gross 120m² − subtractions)** | **~104m²** |
+| **Total subtracted** | **~13.2** |
+| **Net tiled area (gross 120m² − subtractions)** | **~107m²** |
 
-*(Both the building footprint and the hot-tub footprint are now subtracted — both are left un-tiled in Phase 1 and built on the roof build-up in Phase 2.)*
+*(Only the building footprint is subtracted. The hot-tub footprint is **tiled** again from 2 Dec 2026 — the tub sits on the tiles on a denser pedestal grid — so it is no longer subtracted.)*
 
 **The lift bulkhead is tiled over** (concealing the structure), with the tiling adding **as little extra area as possible beyond the existing bulkhead footprint** — i.e. tile the bulkhead itself, don't spread a tiled apron around it. The **N4 planter (Part C) then matches that tiled bulkhead footprint exactly** and sits on top. So the bulkhead area is part of the tiled field and is **not** subtracted.
 
@@ -486,7 +485,7 @@ Adjustable pedestal system with self-levelling head and integrated rubber acoust
 
 > **⚠ Load-bearing — planters, hot tub and parasol bases: detail to the pedestal manufacturer's recommendations.** These concentrated loads sit on the pedestal-and-tile field and **must not point-load a tile mid-span**:
 > - **Planters** (Part C) — heavy **sustained** loads, ~250–350 kg/m² saturated, in long runs on top of the tiles. **The pedestal grid must be designed around every planter** — extra pedestals on the planter bearer lines — and the **sustained weight checked for long-term creep** of the inverted XPS insulation. **Issue every planter footprint to Eterno Ivica + the SE.**
-> - **Hot tub** (Part O) — ~1,120–1,280 kg over ~3.2 m² ≈ **~350–400 kg/m²**. **Its footprint is left un-tiled** — the **dense pedestal cluster / continuous load-spreading base is built directly on the Protectoboard** in Phase 2 (not on the tile field), so this load bears Protectoboard → WCL → XPS → deck without going through tiles. Issue the footprint to Eterno Ivica + IKO + SE for the base design.
+> - **Hot tub** (Part O) — ~1,120–1,280 kg over ~3.2 m² ≈ **~350–400 kg/m²**. **The tub now sits on the tiles** *(2 Dec 2026)* over a **denser pedestal grid** (mid-edge + centre supports so each slab spans ~300mm; heads locked; one acoustic pad per pedestal — add pedestals rather than doubling pads, which would creep). Chosen tub (Jetsetter LX): ~1,185 kg shell + water over 3.69 m², ~480 kg/m² incl. 3 occupants and paving → ~13–27 kPa under the 200mm pedestal bases, well inside the XPS long-term (creep) allowable (~110–130 kPa — **IKO to confirm**). The SE's Rev B already assumes paving under the tub.
 > - **Parasol bases** (Part P) — heavy (~140–280kg); **strong preference to recess them into / below the tiling (into the pedestal void, bearing on the Protectoboard)** rather than sit proud on the tiles (no roof penetration either way). Recessed, the base bears **directly on the Protectoboard** within the void, so it needs a **load-spreading plate under the base** so it doesn't dent the board / insulation — designed with Eterno Ivica + IKO + SE. Both base positions are on the ~300mm raised FA2 tiling.
 >
 > Their support is to be designed **per Eterno Ivica's published load tables and IKO's point-load guidance** — extra/closer-spaced pedestals on the load lines, the correct pedestal rating, and load spread so the path is base/bearer → tile-over-pedestals → pedestals → **(inverted main: Protectoboard → WCL → 190mm XPS insulation → Permaphalt → deck; warm narrow: Protectoboard → Permaphalt → 160mm PIR → deck)**.
@@ -517,7 +516,7 @@ Open joints throughout, as dictated by the pedestal head's spacer tabs (typicall
 
 The finished tile level needs to coordinate with:
 - **Sauna and wet room door thresholds** — pedestal + tile build-up is typically 60–150mm above the asphalt depending on falls
-- **Hot tub base** — the tub's footprint is **left un-tiled**; in Phase 2 a **dense pedestal cluster + continuous load-spreading base is built straight off the Protectoboard** (the shell needs full, level support — not spaced pavers), tub craned on top (see PART O)
+- **Hot tub base** — **the tub sits on the tiles** *(2 Dec 2026)*: the footprint is tiled in Phase 1 on a **denser pedestal grid** (mid-edge + centre supports, heads locked, set dead level), with the tub supplier's thin insulated mat on top; tub craned on in Phase 2 (see PART O)
 - **Parasol bases** — heavy bases **recessed into / below the tiling** (set into the pedestal void on the raised FA2 tiling, bearing on the Protectoboard via a load-spreading plate; mast collared flush at the tile plane) — see PART P
 - **Linear drain in wet room** — continuity of tanking and falls
 - **Lift bulkhead** — tiling must clear the bulkhead and not bridge or trap services
@@ -1699,8 +1698,8 @@ With **Floor Area 2 raised only ~300mm** and the **deepened 1m M2 planters** gua
 | Run | Location | Top of glass | Run length | Notes |
 |---|---|---|---|---|
 | **West dining screen** | West edge of the dining area (FA2) | **1400mm above FFL** | per FA2 west edge — Ronan to scale | Screen to the west of the dining table; coordinate with the **M1(W) planter** |
-| **Hot tub — sauna-to-north run** | The **full wall connecting the sauna to the north wall**, behind the planter | **2000mm above FFL** | full wall — Ronan to scale | Top = 900mm tub rim + 1100mm Approved Doc K guard |
-| **Hot tub — north-wall run** | Along the **north wall** | **2000mm above FFL** | **2800mm** | Same guarding height as the sauna-to-north run |
+| **Hot tub — sauna-to-north run** | The **full wall connecting the sauna to the north wall**, behind the planter | **Installed tub rim + 1,100mm** (≈1,950–1,960mm above tile) | full wall — Ronan to scale | Jetsetter LX rim ≈850–860mm above tile (incl. mat) + 1,100mm Approved Doc K guard. Set on site from the installed rim. ≈60mm above the GA 350 planning height — accepted *(2 Dec 2026)* |
+| **Hot tub — north-wall run** | Along the **north wall** | **Installed tub rim + 1,100mm** | **2800mm** | Same guarding height as the sauna-to-north run |
 
 - **Start (bottom) height of every run — Ronan to confirm with Allan Wiseman (SE).** The glass need not start at FFL; the SE sets the bottom fixing height per run.
 - **How far the glass must extend *below the top of the parapet wall* — Ronan to confirm with the SE.** Because the panels are point-fixed to the **inner face of the parapet** and cantilever upward, each panel needs to run **down the inner parapet face far enough to give the fixings the lever arm they need** for structural integrity. We want the SE to set the **minimum glass depth below the coping/parapet top** that's structurally adequate — deep enough to be safe, but **no deeper than necessary** (every extra mm of glass below the parapet top is cost with no guarding benefit, since it's hidden behind the parapet).
@@ -1711,7 +1710,7 @@ We've chosen frameless toughened laminated glass throughout — keeps the view, 
 ## Glass spec
 
 - Frameless toughened laminated glass (typ. 17.5mm or 21.5mm — engineer to confirm)
-- Heights (top of glass): **hot-tub runs — 2000mm above FFL** (≈1100mm above a 900mm tub rim); **west dining screen — 1400mm above FFL**. Bottom fixing height per run set by the SE.
+- Heights (top of glass): **hot-tub runs — installed tub rim + 1,100mm** (≈1,950–1,960mm above the tile with the Jetsetter LX); **west dining screen — 1400mm above FFL**. Bottom fixing height per run set by the SE.
 - Panelised into **sections** where the run allows, to reduce cost
 - Designed to BS 6180 line loads + Brighton coastal wind loads (significant — seafront exposure)
 
@@ -1724,7 +1723,7 @@ We've chosen frameless toughened laminated glass throughout — keeps the view, 
 
 ## Mounting — side-mounted (face-fix to inner face of parapet)
 
-**Side-mounted, point-fixed to the inner face of the parapet wall.** The glass panels are clamped with individual stainless point-fixings (or a low-profile inner-face channel) into the inner masonry face of the parapet, projecting upward to the required height per run (2000mm above FFL at the hot tub; 1400mm at the west dining screen).
+**Side-mounted, point-fixed to the inner face of the parapet wall.** The glass panels are clamped with individual stainless point-fixings (or a low-profile inner-face channel) into the inner masonry face of the parapet, projecting upward to the required height per run (installed tub rim + 1,100mm at the hot tub, ≈1,950–1,960mm above the tile; 1400mm at the west dining screen).
 
 **Why this mounting:**
 
@@ -1736,7 +1735,7 @@ We've chosen frameless toughened laminated glass throughout — keeps the view, 
 ## What we'd value your steer on
 
 - **Inner-face fixing detail** — point-fixed stainless clamps vs a low-profile inner-face channel; SE to confirm pull-out capacity against the existing masonry given Brighton seafront wind loading
-- **Start (bottom) height per run + glass thickness** — the SE (Allan) to set the **bottom fixing height** of each run (west dining, sauna-to-north, north-wall) and size the glass; the **2000mm-above-FFL hot-tub runs are tall cantilevers**, so the inner-face fixing leverage and panel thickness matter most there. Likely 17.5–21.5mm toughened laminated to BS 6180 — supplier's engineer to confirm
+- **Start (bottom) height per run + glass thickness** — the SE (Allan) to set the **bottom fixing height** of each run (west dining, sauna-to-north, north-wall) and size the glass; the **~1,950mm hot-tub runs are tall cantilevers**, so the inner-face fixing leverage and panel thickness matter most there. Likely 17.5–21.5mm toughened laminated to BS 6180 — supplier's engineer to confirm
 - **Glass depth below the parapet top — the structurally-needed minimum.** With the panels fixed to the inner parapet face, the SE to confirm **how far each panel must extend down below the coping/parapet top** to give the point-fixings enough lever arm for integrity — set to the **minimum that's safe**, since glass hidden behind the parapet adds cost but no guarding height
 - **Panelising into sections** — confirm panel widths that keep cost down without an over-heavy fixing detail
 - **Hot-tub guarding without the planter setback** — with the east/north hot-tub planters removed, is the glass alone acceptable to building control along those sides, or does BC want the tub held back from the glass line? (We're not banking on any concession to lower the glass below 1100mm above the rim = 2000mm above FFL.)
@@ -2118,7 +2117,20 @@ Grouped on the terrace wall beside the wet room door, IP55+ weatherproof:
 
 # PART O — HOT TUB
 
-> **🗓 Phase 2** (needs planning/LBC). It arrives **by crane in Phase 2** — in the **single post-consent crane lift** that also brings up the Phase-2 building materials, glass and parasols (see [Programme & Phasing](#programme--phasing--two-phase-delivery)). The **tub's footprint is left un-tiled in Phase 1**; in Phase 2 the **dense pedestal cluster / continuous load-spreading base is built straight off the exposed Protectoboard** and the tub placed on top. *Phase-1 provisions to build in now:* the 32A radial first-fix and the drain roof penetration only.
+> **🗓 Phase 2** (needs planning/LBC). It arrives **by crane in Phase 2** — in the **single post-consent crane lift** that also brings up the Phase-2 building materials, glass and parasols (see [Programme & Phasing](#programme--phasing--two-phase-delivery)). The **tub's footprint is tiled in Phase 1 on a denser pedestal grid** and the tub is craned onto the tiles in Phase 2 *(2 Dec 2026)*. *Phase-1 provisions to build in now:* the dedicated radial first-fix, the drain roof penetration and the denser pedestal grid.
+
+> **✅ Decision (Dec 2026): Hot Spring Jetsetter LX** (Highlife collection), UK 16 A build, from Happy Hot Tubs (Worthing). Ice Grey shell, Charcoal cabinet; new or a lightly used 2024 model (the tub itself is unchanged between model years).
+>
+> - **Size and weight:** 213 × 173 × 84 cm; 950 L; 235 kg dry; ≈1,185 kg shell + water (Hot Spring's 1,425 kg includes 3 adults); ≈322 kg/m².
+> - **Build:** polymer frame and base pan (no timber); multi-layer foam insulation; Wavemaster 9000 2.5 HP jet pump plus SilentFlo 5000 quiet circulation pump; 195 ft² filtration; **FreshWater salt water care** (client's choice).
+> - **Structure:** our SE (Allan Wiseman, 1 Dec 2026) confirms the LX is "no more onerous than the Marquis Spirit", deflection "will not give rise for concern" and the steel beam has ample capacity. Building Control to confirm the existing calculations are sufficient. SE conditions: waterproofing robustly protected; planters drain freely, raised on spacers, bearers supported.
+> - **Position:** north-west corner of the main terrace (GA 100 Rev C), long side east–west, beside M7. The sauna's north wall to the parapet inner face is ≈2.96 m (scaled).
+> - **Base:** **on the tiles** (FA3 tile top ≈120 mm above the Protectoboard) over a **denser pedestal grid** (mid-edge + centre supports, heads locked, one acoustic pad per pedestal, set dead level), with the supplier's thin insulated jigsaw mat on top. Drains freely through the open joints; pedestals take out the roof fall. Tub supplier to confirm this meets Hot Spring's installation and warranty requirement.
+> - **Glass:** hot-tub runs set to **installed tub rim + 1,100 mm** (Part L).
+> - **Power:** dedicated radial sized for the 16 A build (keeping the planned 32A first-fix gives headroom).
+> - **Delivery:** in the Phase-2 crane lift, or a separate lift if the builder prefers; Happy to position and install on the roof.
+>
+> *The shortlist below is kept for the record.*
 
 We're planning to site a hot tub on the terrace alongside the sauna/wet room building. Including this here because the **structural loading on the terrace deck is the critical question for you**, and the model choice drives weight, footprint, and electrical supply. Final model TBC; shortlist below in our preferred order.
 
@@ -2189,13 +2201,13 @@ The hot tub comes up in the **single post-consent crane lift** that also brings 
 - **A mobile-crane contract lift, not a lorry-loader (HIAB).** The terrace is ~3 storeys up and ~10–15 m in from the rear street, with a ~2.5 m roadside wall — past a lorry-loader's reach, so a **mid-sized mobile crane** is needed (sized by the lift firm's survey). The crane lifts the tub **empty** (dry/shipping weight is a few hundred kg — confirm with the dealer), so **reach and access, not weight, are the binding constraint.**
 - **Contract lift** (the crane firm owns the survey, lift plan, appointed person and insurance) — the right basis for a one-off lift over a listed building.
 - **The builder coordinates** the lift and the consents: the Brighton & Hove **road-closure / parking-suspension permit**, **oversail consent** from affected neighbours (the jib swings over adjoining property), and **ground-bearing checks** (Regency pavements often have vaults beneath). The hot-tub dealer delivers the tub kerbside with its **designated lifting points**.
-- **Placement:** the tub lands on its **un-tiled footprint**, on the **dense pedestal cluster / continuous load-spreading base built off the Protectoboard** in Phase 2, and is protected while the building work finishes, or scheduled last in the lift sequence. The shell needs **full, level support** — confirm the base detail with Ronan / SE / the tub supplier (not spaced pavers alone).
+- **Placement:** the tub lands on its **tiled footprint** (denser pedestal grid, set level) on the supplier's insulated mat, and is protected while the building work finishes, or scheduled last in the lift sequence. Tub supplier to confirm the level paved base meets Hot Spring's installation/warranty requirement.
 
 ## What we need from you on this
 
 - **Filled-load sign-off** sits with our SE (see Part A) — Rev A (8 June) confirms two bounding tubs pass with no strengthening; we're awaiting his confirmation of the weight basis and a single maximum filled weight + maximum load per m² to buy within
 - **Crane lift** — builder to commission a **contract-lift survey** of the rear street now (crane size, set-up position, permits, oversail, ground bearing), so the post-consent lift isn't a late surprise. See "Craning it up" above.
-- **Hot-tub base detail** — the continuous, fully-supported level base built off the Protectoboard on the un-tiled tub footprint (dense pedestals + load-spreading deck), to suit the tub manufacturer's base requirement
+- **Hot-tub base detail** — denser pedestal grid under the tiled tub footprint (mid-edge + centre supports, heads locked, one pad per pedestal, set level), to suit the tub manufacturer's base requirement
 - Best drain route on the terrace — which existing outlet to discharge into, and any tundish / trap detail you'd want
 
 [↑ Back to Contents](#contents)
@@ -2294,7 +2306,7 @@ Access from the flat onto the terrace is via the existing **door/window from the
 - **➡ This builder then supplies and lays the IKO Protectoboard over BOTH sections** (work section 2.0) as the protection/separation layer and pedestal substrate — see Tiling below. *(On the inverted main the Enertherm WCL is laid onto the XPS first, then the Protectoboard over it — per Ronan's GA300; keep this in the IKO spec so the 20-year guarantee stands.)*
 - **🚨 Highest-risk coordination item:** the builder must issue **exact positions of ALL roof penetrations — Phase 1 *and* Phase 2 — and the finished levels (FFLs by zone + the future study threshold) to the roofer BEFORE the roof is closed.** The roofer installs and caps the penetrations; a missed one cannot be added without opening the new roof.
 - **Coordinate the strip-out so the good hardwood deck boards are set aside on site** (work section 0) for reuse in the planters, kitchen and storage — not skipped with the roof waste. **The structural roof joists are retained** (per the SE's calcs) and must not be removed.
-- The **un-tiled building footprint AND the un-tiled hot-tub footprint** are left exposed for the consent wait and need **interim ballast / weather protection** — coordinate with the roofer. (The hot tub is built straight off the Protectoboard in Phase 2.)
+- The **un-tiled building footprint** is left exposed for the consent wait and needs **interim ballast / weather protection** — coordinate with the roofer. (The hot-tub footprint is now tiled in Phase 1.)
 
 ## Work sections
 
@@ -2321,7 +2333,7 @@ Access from the flat onto the terrace is via the existing **door/window from the
 | 2.0 | Protectoboard substrate | Supply & lay **IKO Protectoboard (3.2mm)** over **both** sections, on top of what the roof contract leaves — over the **Enertherm WCL** on the inverted main (the **WCL laid onto the XPS first**, then the Protectoboard over it) and over the **Permaphalt asphalt** on the warm narrow. This is the protection/separation layer the pedestals sit on. No acoustic underlay mat over it | ~120 m² (gross) | On the inverted main, lay the **Enertherm WCL onto the XPS first, then the Protectoboard over it** (per Ronan's GA300); keep this in the IKO spec so the guarantee stands. **Ronan to confirm the hot-tub load can bear on the build-up** (concentrated point load → pedestals → Protectoboard → WCL → XPS → deck — may need local load-spreading) |
 | 2.1 | 40mm Lastra granite-aggregate on pedestals | **40mm AG "Lastra Sahara" reconstituted granite-aggregate flags, 600×400, long side east-west** (wet-PTV ~40, frost/coastal-rated, diamond-ground) on **Eterno Ivica (or equivalent equal-spec)** self-levelling padded pedestals; open joints; acoustic zoning — pads **top+bottom** (main) / **single** (narrow) / **basic** (over lift bulkhead); **treated with AG's recommended stain protectant** before use | ~104 m² net (**order ~120 m²** incl. waste + spares) | **AG Lastra Sahara 600×400×40mm ≈ £29.14/m² ex VAT** (~£3,500 ex VAT / ~£4,200 inc for ~120 m²; steps + treatment + delivery added in full quote). Paving in stock; **bull-nosed Lastra Sahara steps ~4–6 wks**. **~96 kg/m² — AG certify the IKO 80 uplift.** ⚠ **Confirm AG's stain protectant suits the Lastra GROUND finish** (else fall back to CED natural granite); confirm sample + step-unit weight (SE). Builder may substitute an **equivalent-spec pedestal** (Buzon etc.) if cheaper |
 | 2.2 | Levels & steps | 3 zones / 2 levels: FA1 narrow low; **FA2 dining +300mm on ~400mm pedestals, 5.75×5.1m**; FA3 low ~100mm. **Two flights of 3 steps** (400mm tread / 100mm rise): FA1→FA2 up; FA2→FA3 down on FA2's north side, 1500mm wide. Step nosings formed with **plain bull-nosed Lastra Sahara step units** (same material/colour/finish; ~4–6 wk lead) | — | Step going/rise/nosings + handrail/guarding to **Approved Doc K** — Ronan / BC |
-| 2.3 | Phase-2 provisions | Leave **the sauna/wet-room building footprint AND the hot-tub footprint** un-tiled (both bear on the build-up; the **hot tub's pedestal cluster + load-spreading base is built straight off the Protectoboard in Phase 2**). **Form the two recessed parasol-base pockets** in the raised FA2 tiling before tiling — the only heavy-load provision under the tile field. Set out the building + hot-tub load-spread positions | — | A base recess under a finished tile field = lifting tiles. Hot-tub/building bases are built later on exposed Protectoboard |
+| 2.3 | Phase-2 provisions | Leave **the sauna/wet-room building footprint** un-tiled (it bears on the build-up). **Tile the hot-tub footprint on a denser pedestal grid** (mid-edge + centre supports, heads locked, one pad per pedestal, set level) *(2 Dec 2026)*. **Form the two recessed parasol-base pockets** in the raised FA2 tiling before tiling — the only heavy-load provision under the tile field. Set out the building load-spread positions | — | A base recess under a finished tile field = lifting tiles. The building base is built later on exposed Protectoboard; the hot tub sits on the tiles |
 | 2.4 | Overage | Order +10–15% tiles; surplus to client's garage at Sussex Square | — | |
 
 **3. Planters — all built in Phase 1, from the salvaged deck boards (section 0.1)**
@@ -2340,7 +2352,7 @@ Access from the flat onto the terrace is via the existing **door/window from the
 | **M7** | West of hot tub | 2.0m × 600mm | +150mm above the tub rim |
 
 - **Soil / drainage / mulch:** drainage layer, topsoil / lightweight mix, mulch to all planters; **4 olive trees** (2 in N1, 1 in M1, 1 in M2) may need a locally deeper root detail (600mm general depth).
-- **M7 sits beside the hot-tub footprint** (left un-tiled, tile-ready — the tub is built off the Protectoboard in Phase 2). Building M7 now, ahead of the Phase-2 crane lift of the tub, is an **accepted small risk** — coordinate the crane access path with Ronan so M7 isn't in the lift line.
+- **M7 sits beside the hot-tub footprint** (tiled in Phase 1 on a denser pedestal grid; the tub sits on the tiles in Phase 2). Building M7 now, ahead of the Phase-2 crane lift of the tub, is an **accepted small risk** — coordinate the crane access path with Ronan so M7 isn't in the lift line.
 
 **4. Planting** — supply & plant all planters (incl. the 4 olive trees) + the movable pots. **⚠ The final planting plan is still to be agreed** — treat the plant schedule as a **provisional allowance** until confirmed.
 
@@ -2373,7 +2385,7 @@ Access from the flat onto the terrace is via the existing **door/window from the
 | 10.3 | Terrace sockets | Existing 3–4 sockets repositioned above the new tile FFL; **new IP66 double, north wall east end, 450mm FFL** | — | |
 | 10.4 | Smart control | Terrace/lighting Shellys commissioned to Home Assistant | — | Sauna-heater contactor = Phase 2 |
 
-> **Fall protection:** **all glass is Phase 2** (Part L) — a **west dining screen** (top 1400mm above FFL) and **two hot-tub runs** (top 2000mm above FFL; north-wall run 2800mm long). The south/east dining edges are guarded by the deepened 1m M2 planter (no glass). So **no glass in Phase 1.**
+> **Fall protection:** **all glass is Phase 2** (Part L) — a **west dining screen** (top 1400mm above FFL) and **two hot-tub runs** (top = installed tub rim + 1,100mm, ≈1,950mm above the tile; north-wall run 2800mm long). The south/east dining edges are guarded by the deepened 1m M2 planter (no glass). So **no glass in Phase 1.**
 
 **11. Chimney cowl replacement** — Remove the existing chimney cowl (it whistles) and fit the **client-supplied replacement, already bought and on site: Brewer Cowls "Ultimate" Flue Outlet Chimney Cowl, round strap-fix, multifuel, 150–250mm, terracotta.** **Install only** (client-supplied). Best done while the scaffold is up for chimney access.
 
@@ -2438,8 +2450,8 @@ Roof waterproofing / insulation / deck and the scaffold (**separate roof contrac
 
 **5. Glass fall protection (Part L) — all three runs.** Frameless toughened **laminated** glass, **side-mounted (point-fixed to the inner face of the parapet)**, run in **sections** to save cost; the **SE sets the bottom height per run**:
 - **West dining screen** — top **1400mm above FFL**, west edge of FA2.
-- **Hot tub, sauna-to-north run** — top **2000mm above FFL** (900mm tub rim + 1100mm guard), full wall length.
-- **Hot tub, north-wall run** — top **2000mm above FFL**, **2800mm long**.
+- **Hot tub, sauna-to-north run** — top **installed tub rim + 1,100mm** (≈1,950–1,960mm above the tile), full wall length.
+- **Hot tub, north-wall run** — top **installed tub rim + 1,100mm**, **2800mm long**.
 
 Confirm BC guarding now the hot-tub glass guards the east/north sides directly (old M5/M6 planters removed).
 
