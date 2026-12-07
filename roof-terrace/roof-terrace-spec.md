@@ -155,7 +155,7 @@ The **flat-roof replacement is going ahead as a separate job**. **Scaffolding go
 | **N — Wet Room** | **2** | Building — needs consent. *Phase-1 provision:* WC soil + linear-drain + basin + electric-shower + external-shower penetrations, and electrical first-fix. |
 | **O — Hot Tub** | **2** | Arrives by **crane** in Phase 2 — in the **single post-consent lift** with the Phase-2 materials (see below). **Jetsetter LX chosen** (Part O). Its footprint is **tiled in Phase 1 on a denser pedestal grid**; the tub sits on the tiles on the supplier's insulated mat *(2 Dec 2026)*. *Phase-1 provision:* dedicated radial first-fix + drain penetration + the denser pedestal grid. |
 | **P — Parasols** | **2** | "Umbrellas" — with the building. *Phase-1 provision:* the **recessed base pockets + load-spread** for the two bases (set into / below the tiling on the raised FA2 section, bearing on the Protectoboard) set out **before** the pedestal grid is fixed. |
-| **Q — Study Door / Window** | **2** | Fenestration change → LBC. *Phase-1 provision:* set the narrow-section tile FFL so the future lowered, level threshold will work. |
+| **Q — Study Door / Window** | **1 + later** | **Cat flap through the wall + Store 1 adjusted: now.** Window → door later, under a separate LBC application. *Provision:* narrow-section tiles ~40mm below the study floor so a level threshold will work. |
 
 ## Phase-1 provisions that unlock Phase 2 (the "do it now or regret it" list)
 
@@ -1285,7 +1285,7 @@ Total: ~£4,000-4,400 across the 5-module linear layout.
 
 | # | Position | Footprint (W × D) | Notes |
 |---|---|---|---|
-| **1 — Narrow, general** | Narrow section | **1.10 × 0.75m** × **~1.0m high** | General narrow-section storage; cupboard with internal shelves. Bee bricks integrated into an external face (Part D). Conduit-boxing is handled in the kitchen sink cupboard (Part F). |
+| **1 — Narrow, general** | Narrow section | **1.10 × 0.75m** × **~1.0m high** | General narrow-section storage; cupboard with internal shelves. Bee bricks integrated into an external face (Part D). **Adjusted for the study cat flap** (Part Q): a clear, open cat bay at the wall end, or the unit shortened by about 300mm, so the cat can get fully out. Conduit-boxing is handled in the kitchen sink cupboard (Part F). |
 | **2 — Litter Robot** (in the kitchen run) | **North end of the outdoor kitchen run** | **1.05 × 1.00m** × under the kitchen worktop (~0.9m) | Houses the cat's **Litter Robot 4/5** — the 1.0m depth gives the room the LR needs (~686mm deep + cat-landing space). **Built into the kitchen line under the continuous stainless worktop** (Part F). **Cat flap** in the front face + **240V power** (Part K). |
 | **4 — Main (NE) store** | NE of the main section | **1.60 × 1.20m** × **~1.2m high** | General terrace storage — hot tub cover when off, BBQ accessories, garden tools, cushions, hot tub chemicals. |
 
@@ -1374,7 +1374,7 @@ Because access is via front doors, the roof is a **fixed sloped top** with no op
 - **Power:** battery-only (4× AA) — no wiring needed
 - **Internal coordination:** flap position must leave the LR landing/step-up zone clear, and not conflict with socket #4 in Store 2. Confirm internal layout with Ronan.
 
-**A separate cat flap from the flat → terrace** is planned (location TBC — probably in one of the existing flat-to-terrace doors). Bond McCart to detail.
+**A separate cat flap from the flat → terrace** goes **through the wall beside the study window, on the hinge side**: the same SureFlap model, with a tunnel liner. **Fitted now; see Part Q.** Store 1, outside it, is adjusted so the cat can get out.
 
 ## Ventilation
 
@@ -1394,7 +1394,7 @@ Cushion / fabric storage needs **passive airflow** to prevent damp:
 - **Heights:** Store 1 ~1.0m (to line up with the railings), Store 4 ~1.2m, all below parapet; Store 2 sits under the ~0.9m kitchen worktop — clears the ~725mm LR comfortably (the unit slides out to open its lid)
 - **Hardware finish** — brushed stainless vs powder-coated black (to match the building cladding)
 - **Cat-flap brand confirmation** — SureFlap Microchip recommended
-- **Separate cat flap from flat → terrace** — location TBC, for Ronan to detail
+- **Separate cat flap from flat → terrace** — through the wall beside the study window (Part Q); Ronan to confirm the wall detail and the Store 1 adjustment
 
 [↑ Back to Contents](#contents)
 
@@ -2263,24 +2263,52 @@ The mast lifts out and the collar caps flush so the surface is clean over winter
 
 # PART Q — TERRACE ACCESS: STUDY DOOR / WINDOW
 
-> **🗓 Phase 2** (fenestration change → LBC). *Phase-1 provision to build in now:* set the narrow-section tile FFL so the future lowered, level threshold will work once the new door/window goes in. See [Programme & Phasing](#programme--phasing--two-phase-delivery).
+> **🗓 Two steps (revised 7 Dec 2026).** **Now:** a **cat flap through the wall** beside the study window, with **Store 1 adjusted** so the cat can get out. **Later:** turn the window into a door. That needs Listed Building Consent, through a separate application after the current approvals. *Provision already in place:* the narrow-section tiles sit about 40mm below the study floor, so a level threshold will work when the door goes in.
 
-Access from the flat onto the terrace is via the existing **door/window from the study** at the **south end of the narrow terrace**. We want to turn this into a proper level threshold.
+Access from the flat onto the terrace is through the existing **study window** at the **south end of the narrow terrace**. It's a timber casement, **1,060mm wide × 1,430mm high**, styled as a four-pane sash, opening outwards and hinged on the right as seen from the terrace. The bottom of the frame is **170mm above the study floor** and **210mm above the new tiles**.
 
-## Change
+![Study door — existing and proposed (photo mock-up, 6 Dec 2026)](drawings/study-door/door-proposed-6-12-26.png)
 
-- **Lower the sill by 170mm** so it sits **flush / level with the internal study floor**, giving a level (or near-level) threshold out onto the narrow terrace — which is now kept low (see Part A, "Levels across the terrace").
-- This requires a **new door/window unit** to suit the lowered opening.
+*Photo mock-up, not a measured drawing.*
 
-## Planning
+## Now — cat flap through the wall
 
-- **This alteration to the building fabric will require planning approval / Listed Building Consent** (a change to an opening / fenestration on a Grade I listed building). To be included in the full application alongside the other heritage items (sauna height, cladding, etc.). **Now also set out in the [Planning Case](#planning-case--why-the-refined-scheme-merits-support) ("A second honest change — the study door")** so the heritage officer sees it up front (it was not part of the pre-app).
+- **Flap:** the **same SureFlap Microchip Cat Flap as the Litter Robot store** (Part G), fitted with **Sure Petcare tunnel extenders / a wall liner** to suit the wall thickness.
+- **Position:** **through the wall on the hinge side of the window.** That's the left as seen from inside, where there is about **510mm of wall**; the other side has only about 205mm, too narrow. Set it **low**, with the inside lip about 100–150mm above the study floor. Outside, it lands about 40mm higher above the tiles.
+- **Clearances:**
+  - keep it **clear of the downpipe and the cable** on the outside face
+  - keep it **clear of the door when it later opens back against this wall**, either by holding the door with a stay at about 90° or by using a slim-profile outer frame.
+- **Building fabric:** a sealed liner through the wall, with insulation and any cavity or damp-proof line kept continuous. Make good the render to match, and add a small rain hood or drip over the outer face.
+- **Store 1:** it sits outside this position. **Adjust it so the cat can get fully out onto the terrace.** Either:
+  - **leave a clear bay at the wall end of Store 1**, at least 300mm wide and 350mm high, open on the terrace side with no door, its floor level with the flap's lower lip, or
+  - **shorten Store 1 by about 300mm** so the flap opens straight onto open terrace.
+
+  Either way, no dead end: the cat must be able to step out and turn.
+
+## Later — window to door (separate Listed Building Consent)
+
+The aim is for the opening to look as it does now: **today's window, carried down to the floor**.
+
+- **One outward-opening leaf, the full width of today's frame,** replicating the existing **four-pane glazing exactly**: same bars, proportions and white paint. Slim heritage glazing bars on a double-glazed unit.
+- **Head height unchanged,** so it stays aligned with the neighbouring window. The door will be **about 1,600mm high**: low, and you duck through it. Accepted, to keep the alignment.
+- **Below the glass:** **a single deep plain bottom rail** (about 250mm of solid timber), with a **fine bead at today's window-bottom line** and a **slim weatherboard** at the base. No panels; there isn't room for them at this height.
+- **Threshold flush with the study floor.** The tiles outside sit **25–40mm lower** (lift the pedestals at the door if a step under 15mm is wanted), with a **linear slot drain** in front.
+- **Hardware:** multi-point lock, and a **stay holding the door at about 90°** in wind.
+- **Planning:** the alteration is to the 2011 roof-level construction, in a style matching the existing window. It still needs **Listed Building Consent**, as part of a Grade I listed building. It will be a **separate, small application** after the current approvals, with before-and-after elevations.
 
 ## What we'd value your steer on
 
-- **Detailing of the lowered opening** — structural head/sill, weathering, and a watertight **level-threshold** detail onto the terrace (e.g. a threshold drainage channel so water can't track back inside at the flush junction).
-- **Specification of the new door/window** — thermal performance, security, and a conservation-appropriate appearance for the listed building.
-- **Heritage justification** for the altered opening, for the application.
+- **Cat flap, now:**
+  - the wall construction at the flap position, and the liner and sealing detail
+  - the exact outside position, clear of the pipe, cable and the future door swing
+  - **whether the flap itself needs Listed Building Consent**, or is minor enough on 2011 fabric to proceed.
+- **Store 1:** confirm the adjustment (open bay or shorter unit) with the builder.
+- **Door, later:**
+  - a measured elevation of the existing frame and head
+  - the structural detail for lowering the opening by 170mm
+  - the **level-threshold and waterproofing detail with IKO** (the 150mm upstand rule: channel drain plus a metal sub-sill)
+  - the joinery specification
+  - the Listed Building Consent route and its timing.
 
 [↑ Back to Contents](#contents)
 
@@ -2459,7 +2487,7 @@ Confirm BC guarding now the hot-tub glass guards the east/north sides directly (
 
 **6. Parasols (Part P)** — 2× **cantilever side-pole**, marine-grade: dining **3×3**, sofa **3×3**. **Bases recessed into / below the tiling** (set into the pedestal void on the ~300mm raised FA2 tiling, bearing on the Protectoboard via a load-spreading plate, mast collared flush — **no roof penetration**); fallback = surface-weighted base over a pedestal load-spread or ballasted within a planter; **furl in strong wind**. **PC sum** until the model is chosen.
 
-**7. Study door / window (Part Q)** — **lower the sill 170mm** flush with the internal floor; new door/window unit; **watertight level-threshold** detail (e.g. threshold drainage channel). **Fenestration change → LBC.**
+**7. Study door / window (Part Q)** — **now:** a SureFlap microchip cat flap with a tunnel liner through the wall beside the study window, on the hinge side, with Store 1 adjusted so the cat can get out. **Later, under a separate LBC application:** window → door replicating today's glazing, head unchanged (~1,600mm high), deep plain bottom rail and weatherboard, threshold flush with the floor, slot drain.
 
 **8. Final M&E (Parts K, J)** — sauna-heater Shelly Plus 1PM + 40A contactor; building eave-soffit downlights; final connections to sauna, wet room and hot tub off the Phase-1 first-fix.
 
